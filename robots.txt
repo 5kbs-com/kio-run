@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://kio.run/sitemap.xml
+Sitemap: https://www.kio.run/sitemap.xml

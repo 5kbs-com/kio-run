@@ -4,8 +4,8 @@
 
 ## Search and registration
 
-- [Check availability](https://kio.run/): Enter a label such as my-project. The form opens the availability check on 5KBS.
-- [Search guide](https://kio.run/skills/kio-domain-search/SKILL.md): Label rules, the search handoff and what the results mean.
+- [Check availability](https://www.kio.run/): Enter a label such as my-project. The form opens the availability check on 5KBS.
+- [Search guide](https://www.kio.run/skills/kio-domain-search/SKILL.md): Label rules, the search handoff and what the results mean.
 - [Domain controls](https://www.5kbs.com/en/cloud/kio-zone#domains): A verified account is required to register a domain. Owners can manage DNS records, nameservers and renewals.
 
 ## Public tools
