@@ -1,0 +1,15 @@
+# Kio Zone
+
+> Kio Zone offers free .kio.run subdomains for websites, apps and personal projects. Registration, DNS management and yearly renewal are provided by 5KBS.
+
+## Search and registration
+
+- [Check availability](https://kio.run/): Enter a label such as my-project. The form opens the availability check on 5KBS.
+- [Search guide](https://kio.run/skills/kio-domain-search/SKILL.md): Label rules, the search handoff and what the results mean.
+- [Domain controls](https://www.5kbs.com/en/cloud/kio-zone#domains): A verified account is required to register a domain. Owners can manage DNS records, nameservers and renewals.
+
+## Public tools
+
+- [WHOIS](https://www.5kbs.com/en/cloud/kio-zone#whois): Look up public registration information. Registrant details are private by default.
+- [DNS lookup](https://www.5kbs.com/en/cloud/kio-zone#lookup): Inspect public DNS records.
+- [Report abuse](https://www.5kbs.com/en/cloud/kio-zone#abuse): Report suspected misuse of a subdomain.
